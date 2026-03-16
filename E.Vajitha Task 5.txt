@@ -1,0 +1,185 @@
+1.Learn what attributes are in HTML. Explore how they provide extra information about elements (e.g., href, src, alt).
+
+Ans: HTML attributes are used to provide extra information about HTML elements. They are written inside the opening tag and usually come in name and value pairs.
+Examples of attributes are href, src, alt, class, id.
+
+<!DOCTYPE html>
+<html>
+<body>
+  <a href="https://www.google.com">Visit Google</a>
+  <img src="image.jpg" alt="Sample Image">
+</body>
+</html>
+
+2.Learn how to use class for styling multiple elements with CSS. Practice applying same class to multiple tags.
+
+Ans: The class attribute is used to apply the same style to multiple HTML elements using CSS.
+We can use the same class name for many tags.
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+ .text {
+ color: blue;
+ font-size: 20px;
+ }
+</style>
+</head>
+<body>
+ <p class="text">This is first paragraph</p>
+ <p class="text">This is second paragraph</p>
+ <h2 class="text">This is heading</h2>
+</body>
+</html>
+
+3.Understand the uniqueness of id. Use it for styling and JavaScript targeting. Practice assigning unique IDs.
+
+Ans: The id attribute is used to uniquely identify a single HTML element.
+Each element should have a different id. It is used for CSS styling and JavaScript targeting.
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+ #title {
+ color: red;
+ }
+</style>
+</head>
+<body>
+ <h1 id="title">Welcome to My Webpage</h1>
+ <p id="para">This is a paragraph</p>
+</body>
+</html>
+
+4.Explore the title attribute (tooltip on hover) and practice with attributes like lang, style, and hidden.
+
+Ans:The title attribute is used to show a tooltip text when we move the mouse over an element.
+Other attributes like lang, style, and hidden are also used to give additional information to elements.
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Attributes Example</title>
+</head>
+<body>
+ <h2 title="This is a heading tooltip">Move mouse here</h2>
+ <p style="color:blue;">This text is blue using style attribute</p>
+ <p hidden>This text is hidden</p>
+</body>
+</html>
+
+5.Create hyperlinks with href. Practice absolute links (to external websites) and relative links (to local files).
+
+Ans: Hyperlinks are used to connect one webpage to another webpage using the <a> tag with the href attribute.
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Hyperlink Example</title>
+</head>
+<body>
+ <h2>Absolute Link</h2>
+ <a href="https://www.google.com">Visit Google</a>
+<h2>Relative Link</h2>
+ <a href="about.html">Go to About Page</a>
+</body>
+</html>
+
+6.Add attributes like target="_blank", download, mailto:. Create navigation between pages.
+
+Ans:In HTML, attributes like target, download, and mailto are used with hyperlinks to perform different actions.
+
+<!DOCTYPE html>
+<html>
+<head>
+ <title>Link Attributes Example</title>
+</head>
+<body>
+ <h2>Open Link in New Tab</h2>
+ <a href="https://www.google.com" target="_blank">Open Google</a>
+ <h2>Download File</h2>
+ <a href="sample.pdf" download>Download PDF</a>
+ <h2>Send Email</h2>
+ <a href="mailto:example@gmail.com">Send Email</a>
+ <h2>Navigation Between Pages</h2>
+ <a href="home.html">Home</a> |
+ <a href="about.html">About</a> |
+ <a href="contact.html">Contact</a>
+</body>
+</html>
+
+7.Learn src and alt attributes. Insert images into a webpage.
+
+Ans: Images are added in a webpage using the <img> tag.
+The src attribute is used to specify the image path.
+The alt attribute is used to give a description of the image.
+
+<!DOCTYPE html>
+<html>
+<head>
+ <title>Image Example</title>
+</head>
+<body>
+ <h2>Insert Image</h2>
+ <img src="image.jpg" alt="Sample Image">
+</body>
+</html>
+
+8.Practice adding image dimensions (width, height), responsive images, and clickable images (image inside <a>).
+
+Ans:In HTML, we can set image size using width and height attributes.
+Responsive images adjust to screen size using style width:100%.
+Images can also be made clickable by placing them inside the <a> tag.
+
+<!DOCTYPE html>
+<html>
+<head>
+ <title>Image Example</title>
+</head>
+<body>
+ <h2>Image with Width and Height</h2>
+ <img src="image.jpg" alt="Vajitha" width="200" height="150">
+ <h2>Responsive Image</h2>
+ <img src="image.jpg" alt="Vajitha Image" style="width:100%;height:auto;">
+ <h2>Clickable Image</h2>
+ <a href="https://www.google.com">
+ <img src="image.jpg" alt="Vajitha Google Image" width="200">
+</a>
+</body>
+</html>
+
+9.Create a webpage with navigation links, multiple sections using IDs, and images with proper alt text and titles.
+
+Ans:<!DOCTYPE html>
+ <html>
+<head>
+<title>My Webpage</title>
+</head>
+
+<body>
+
+<h1>Welcome to My Webpage</h1>
+
+<a href="#home">Home</a> |
+<a href="#about">About</a> |
+<a href="#gallery">Gallery</a> |
+<a href="#contact">Contact</a>
+
+<hr>
+
+<h2 id="home">Home</h2>
+<p>Welcome to my website.</p>
+
+<h2 id="about">About Me</h2>
+<p>My name is Vajitha. I am studying B.Tech IT.</p>
+
+<h2 id="gallery">Gallery</h2>
+<img src="image.jpg" alt="Nature Image" title="Beautiful Nature" width="200">
+
+<h2 id="contact">Contact</h2>
+<p>Email: example@gmail.com</p>
+
+</body>
+</html>
